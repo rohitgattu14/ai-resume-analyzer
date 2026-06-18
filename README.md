@@ -1,5 +1,10 @@
 # AI Resume Analyzer
 
+Live Demo: https://ai-resume-analyzerrohit.streamlit.app/
+
+ GitHub Repository: https://github.com/rohitgattu14/ai-resume-analyzer
+
+
 ## Overview
 
 AI Resume Analyzer is an ATS (Applicant Tracking System) inspired application that analyzes resumes using Natural Language Processing (NLP) and Transformer-based techniques. The system compares resumes with job descriptions, extracts relevant keywords, identifies matched and missing skills, and generates an ATS compatibility score.
